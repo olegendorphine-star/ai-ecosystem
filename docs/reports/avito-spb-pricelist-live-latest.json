@@ -1,19 +1,21 @@
 {
   "account_mutations": 0,
   "active_items": {
-    "active_page_count": 3,
-    "chita_candidate_active": false,
+    "active_page_count": 5,
+    "chita_candidate_active": true,
+    "chita_public_ad_id": 8414224003,
+    "chita_public_url": "https://www.avito.ru/chita/predlozheniya_uslug/ii-assistent_dlya_biznesa_i_dokumentov_8414224003",
     "moscow_active": true,
     "spb_active": true,
     "spb_public_ad_id": 8477159401,
     "spb_public_url": "https://www.avito.ru/sankt-peterburg/predlozheniya_uslug/ii-assistent_dlya_biznesa_i_bazy_znaniy_8477159401",
-    "surgut_active": false
+    "surgut_active": true
   },
   "api_check_status": "checked",
   "autoload_posts": 0,
   "charges_rub": 0,
-  "checked_at_utc": "2026-12-08T02:14:04+00:00",
-  "chita_confirmed_active": false,
+  "checked_at_utc": "2026-12-08T23:37:08+00:00",
+  "chita_confirmed_active": true,
   "current_items_check": "read",
   "current_upload": {
     "chita_avito_id": 8414224003,
