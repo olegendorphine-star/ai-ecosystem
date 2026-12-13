@@ -1,7 +1,7 @@
 {
   "account_mutations": 0,
   "active_items": {
-    "active_page_count": 5,
+    "active_page_count": 4,
     "chita_candidate_active": true,
     "chita_public_ad_id": 8414224003,
     "chita_public_url": "https://www.avito.ru/chita/predlozheniya_uslug/ii-assistent_dlya_biznesa_i_dokumentov_8414224003",
@@ -14,7 +14,7 @@
   "api_check_status": "checked",
   "autoload_posts": 0,
   "charges_rub": 0,
-  "checked_at_utc": "2026-12-12T05:56:46+00:00",
+  "checked_at_utc": "2026-12-13T04:36:53+00:00",
   "chita_confirmed_active": true,
   "current_items_check": "read",
   "current_upload": {
@@ -34,10 +34,8 @@
     "upload_status": "success"
   },
   "feed_ad_count": 5,
-  "fifth_check_status": "confirmed",
-  "fifth_confirmed_active": true,
-  "fifth_public_ad_id": 8378846522,
-  "fifth_public_url": "https://www.avito.ru/krasnoyarsk/predlozheniya_uslug/avtomatizatsiya_excel_i_google_tablits_otchety_8378846522",
+  "fifth_check_status": "no_exact_active_match",
+  "fifth_confirmed_active": false,
   "http": {
     "active_items": 200,
     "current_items": 200,
